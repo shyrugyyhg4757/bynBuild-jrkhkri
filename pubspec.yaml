@@ -1,0 +1,24 @@
+name: modhub
+description: Legend Craft - Minecraft Java and Bedrock mods manager
+publish_to: none
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: 1.2.2
+  crypto: 3.0.3
+  shared_preferences: 2.3.2
+  file_picker: 8.1.2
+  path_provider: 2.1.4
+  open_filex: 4.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
